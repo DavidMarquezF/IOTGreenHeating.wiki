@@ -1,5 +1,7 @@
 # Connection
 
+The wire connection is done accordingly to the connection presented on [this](https://github.com/eliteio/PietteTech_DHT) page.
+
 ![DHT22 connections](https://user-images.githubusercontent.com/71066661/96481219-8a718d00-123b-11eb-8ddf-922fbecfa440.jpg)
 
 The connection have to be done according to the macro defined (here we are using D3 pin for getting the sensor output). We also have to specify type of the sensor using, in this case DHT22:
