@@ -5,10 +5,10 @@ Still, this generates a fairly long JSON response, so to make it usable with the
 ```
 {
     "event": "greenproduction",
-    "url": "https://www.energidataservice.dk/proxy/api/datastore_search_sql?sql=SELECT%20*%20from%20%22electricitybalancenonv%22%20ORDER%20BY%20%22HourUTC%22%20DESC%20LIMIT%201",
+    "url": "https://www.energidataservice.dk/proxy/api/datastore_search_sql?sql=SELECT%20*%20from%20%22electricitybalancenonv%22%20WHERE%20%22PriceArea%22%20=%20%27DK1%27%20ORDER%20BY%20%22HourUTC%22%20DESC%20LIMIT%201",
     "requestType": "GET",
     "noDefaults": false,
     "rejectUnauthorized": true,
-    "responseTemplate": "{{#result}}\n{{#records}}\n{{TotalLoad}}~{{Biomass }}~{{SolarPower}}~{{OffshoreWindPower}}\n{{/records}}\n{{/result}}"
+    "responseTemplate": "{{#result}}\n{{#records}}\n{{_id}}~{{TotalLoad}}~{{OnshoreWindPower}}~{{OffshoreWindPower}}~{{Biomass}}~{{SolarPower}}~{{HydroPower}}~{{OtherRenewable}}\n{{/records}}\n{{/result}}"
 }
 ```
